@@ -1,1 +1,1 @@
-Welcome to the lernos wiki!
+Welcome to the lernOS wiki!
