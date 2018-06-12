@@ -3,15 +3,19 @@ Welcome to the lernOS wiki! Everybody can contribute content related to #lernOS.
 lernOS was created inspired by a lot of methods, frameworks, and approaches. Here is a (never complete) list:
 
 * Business Model Canvas
+* Cynefin
 * Dual Operating System
+* Future Backwards
 * Getting Things Done
-* Holacracy
 * Grossmann Method
+* Holacracy
 * Lean in
+* Learning Organization
 * Mastermind Groups
 * Management 2.0
 * Management 3.0
 * Objective Key Results
+* PDCA-Circle
 * Personal Information Management
 * Personal Knowledge Mastery
 * Scrum
