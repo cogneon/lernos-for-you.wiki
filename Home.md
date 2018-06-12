@@ -6,6 +6,7 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 * 70/20/10 Model
 * Business Model Canvas
 * Cynefin
+* Design Thinking
 * Dual Operating System
 * Enterprise 2.0
 * Future Backwards
@@ -30,5 +31,6 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 * Scientific Management
 * Scrum
 * Sociocracy 3.0
+* VUCA
 * Web 2.0
 * Working Out Loud
