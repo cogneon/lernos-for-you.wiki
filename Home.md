@@ -22,6 +22,7 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 1. Lean Startup
 1. Lean Thinking
 1. **Learning Organization** by David Garvin: 3 building blocks of the learning Organization (a supportive learning environment, concrete learning processes, leadership that reinforces learning) - Sources: [Paper](https://hbr.org/2008/03/is-yours-a-learning-organization) (2008), [Video](https://www.youtube.com/watch?v=lUP4WcfNyAA)
+1. Lifehacks
 1. Mastermind Groups
 1. Management 2.0
 1. Management 3.0
@@ -42,4 +43,5 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 1. Sociocracy 3.0
 1. VUCA
 1. Web 2.0
+1. Workhacks
 1. Working Out Loud
