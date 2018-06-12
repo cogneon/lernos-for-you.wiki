@@ -3,34 +3,34 @@ Welcome to the lernOS wiki! Everybody can contribute content related to #lernOS.
 # lernOS Roots & Inspiration
 lernOS was created inspired by a lot of methods, frameworks, and approaches to master living and working in the 21st century. Here is a (never complete) list:
 
-* 70/20/10 Model
-* Business Model Canvas
-* Cynefin
-* Design Thinking
-* Dual Operating System
-* Enterprise 2.0
-* Future Backwards
-* Getting Things Done
-* Grossmann Method
-* Holacracy
-* Lead User Innovation
-* Lean in
-* Learning Organization
-* Mastermind Groups
-* Management 2.0
-* Management 3.0
-* Management by Objectives
-* Memex
-* Mind map
-* Mindset, Skillset, Toolset
-* Objective Key Results
-* PDCA-Circle
-* Personal Information Management
-* Personal Knowledge Mastery
-* Pomodoro Technique
-* Scientific Management
-* Scrum
-* Sociocracy 3.0
-* VUCA
-* Web 2.0
-* Working Out Loud
+1. 70/20/10 Model
+1. Business Model Canvas
+1. Cynefin
+1. Design Thinking
+1. Dual Operating System
+1. Enterprise 2.0
+1. Future Backwards
+1. Getting Things Done
+1. Grossmann Method
+1. Holacracy
+1. Lead User Innovation
+1. Lean in
+1. Learning Organization
+1. Mastermind Groups
+1. Management 2.0
+1. Management 3.0
+1. Management by Objectives
+1. Memex
+1. Mind map
+1. Mindset, Skillset, Toolset
+1. Objective Key Results
+1. PDCA-Circle
+1. Personal Information Management
+1. Personal Knowledge Mastery
+1. Pomodoro Technique
+1. Scientific Management
+1. Scrum
+1. Sociocracy 3.0
+1. VUCA
+1. Web 2.0
+1. Working Out Loud
