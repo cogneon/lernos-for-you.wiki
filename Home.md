@@ -1,6 +1,6 @@
 Welcome to the lernOS wiki! Everybody can contribute content related to #lernOS. Netiquette: be excellent to each other.
 
-lernOS was created inspired by a lot of methods, frameworks, and approaches. Here is a (never complete) list:
+lernOS was created inspired by a lot of methods, frameworks, and approaches to master living and working in the 21st century. Here is a (never complete) list:
 
 * Business Model Canvas
 * Cynefin
