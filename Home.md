@@ -5,6 +5,8 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 
 1. 70/20/10 Model
 1. Business Model Canvas
+1. Business Motivation Model
+1. Community of Practice
 1. Cynefin
 1. Design Thinking
 1. Dual Operating System
@@ -13,6 +15,7 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 1. Getting Things Done
 1. Grossmann Method
 1. Holacracy
+1. Hoshin Kanri
 1. Lead User Innovation
 1. Lean in
 1. **Learning Organization** by David Garvin: 3 building blocks of the learning Organization (a supportive learning environment, concrete learning processes, leadership that reinforces learning) - Sources: [Paper](https://hbr.org/2008/03/is-yours-a-learning-organization) (2008), [Video](https://www.youtube.com/watch?v=lUP4WcfNyAA)
