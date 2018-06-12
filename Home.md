@@ -14,7 +14,7 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 1. Cynefin
 1. Design Thinking
 1. Dual Operating System
-1. Enterprise 2.0
+1. **Enterprise 2.0** by Andrew McAfee: the use of emergent social software platforms within companies, or between companies and their partners or customers - Sources: [Blog with Definition](http://andrewmcafee.org/2006/05/enterprise_20_version_20/) (2005), [Article](https://sloanreview.mit.edu/article/enterprise-the-dawn-of-emergent-collaboration/) (2006), [Video](https://youtu.be/vM3p_Gqx3FA)
 1. Future Backwards
 1. Getting Things Done
 1. Grossmann Method
@@ -27,7 +27,7 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 1. Lean in
 1. Lean Startup
 1. Lean Thinking
-1. **Learning Organization** by David Garvin: 3 building blocks of the learning Organization (a supportive learning environment, concrete learning processes, leadership that reinforces learning) - Sources: [Paper](https://hbr.org/2008/03/is-yours-a-learning-organization) (2008), [Video](https://www.youtube.com/watch?v=lUP4WcfNyAA)
+1. **Learning Organization** by David Garvin: 3 building blocks of the learning Organization (supportive learning environment, concrete learning processes, leadership that reinforces learning) - Sources: [Article](https://hbr.org/2008/03/is-yours-a-learning-organization) (2008), [Video](https://www.youtube.com/watch?v=lUP4WcfNyAA)
 1. Lifehacks
 1. Mastermind Groups
 1. Management 2.0
