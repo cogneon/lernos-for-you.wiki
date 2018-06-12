@@ -19,6 +19,8 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 * Management 2.0
 * Management 3.0
 * Management by Objectives
+* Memex
+* Mind map
 * Objective Key Results
 * PDCA-Circle
 * Personal Information Management
