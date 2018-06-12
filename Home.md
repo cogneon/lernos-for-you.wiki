@@ -4,7 +4,7 @@ Welcome to the lernOS wiki! Everybody can contribute content related to #lernOS.
 lernOS was created inspired by a lot of methods, frameworks, and approaches to master living and working in the 21st century. Here is a (never complete) list:
 
 1. 70/20/10 Model
-1. Business Model Canvas
+1. Business Model Generation
 1. Business Motivation Model
 1. Community of Practice
 1. Cynefin
