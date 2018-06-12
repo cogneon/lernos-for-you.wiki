@@ -34,6 +34,7 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 1. Personal Information Management
 1. Personal Knowledge Mastery
 1. Pomodoro Technique
+1. Responsive Organization
 1. Scientific Management
 1. Scrum
 1. Sociocracy 3.0
