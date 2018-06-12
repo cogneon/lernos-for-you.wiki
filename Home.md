@@ -18,11 +18,13 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 * Mastermind Groups
 * Management 2.0
 * Management 3.0
+* Management by Objectives
 * Objective Key Results
 * PDCA-Circle
 * Personal Information Management
 * Personal Knowledge Mastery
 * Pomodoro Technique
+* Scientific Management
 * Scrum
 * Sociocracy 3.0
 * Web 2.0
