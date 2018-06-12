@@ -20,6 +20,7 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 1. Holacracy
 1. Hoshin Kanri
 1. Intellectual Capital
+1. Knowledge Society
 1. Knowledge Worker
 1. Lead User Innovation
 1. Lean in
