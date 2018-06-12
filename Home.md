@@ -1,10 +1,12 @@
 Welcome to the lernOS wiki! Everybody can contribute content related to #lernOS. Netiquette: be excellent to each other.
 
+# lernOS Roots & Inspiration
 lernOS was created inspired by a lot of methods, frameworks, and approaches to master living and working in the 21st century. Here is a (never complete) list:
 
 * Business Model Canvas
 * Cynefin
 * Dual Operating System
+* Enterprise 2.0
 * Future Backwards
 * Getting Things Done
 * Grossmann Method
@@ -21,4 +23,5 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 * Personal Knowledge Mastery
 * Scrum
 * Sociocracy 3.0
+* Web 2.0
 * Working Out Loud
