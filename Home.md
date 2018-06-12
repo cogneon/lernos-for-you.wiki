@@ -9,6 +9,7 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 * Getting Things Done
 * Grossmann Method
 * Holacracy
+* Lead User Innovation
 * Lean in
 * Learning Organization
 * Mastermind Groups
