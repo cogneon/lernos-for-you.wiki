@@ -8,6 +8,7 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 1. Beyond Budgeting
 1. Business Model Generation
 1. Business Motivation Model
+1. Cluetrain Manifesto
 1. **Community of Practice** by Etienne Wenger: group of people who share a passion for something they know how to do and who interact regularly to learn how to do it better - Sources: [Paper](https://hbr.org/2000/01/communities-of-practice-the-organizational-frontier) (2000), [Introduction Article](http://wenger-trayner.com/introduction-to-communities-of-practice/), [Quick Start-Up Guide](http://ec.europa.eu/employment_social/equal_consolidated/data/document/0709-cop-guide_en.pdf), [Video](https://youtu.be/71xF7HTEipo)
 1. Cynefin
 1. Design Thinking
