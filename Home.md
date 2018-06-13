@@ -16,7 +16,7 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 1. Dual Operating System
 1. **Enterprise 2.0** by Andrew McAfee: the use of emergent social software platforms within companies, or between companies and their partners or customers - Sources: [Blog with Definition](http://andrewmcafee.org/2006/05/enterprise_20_version_20/) (2005), [Article](https://sloanreview.mit.edu/article/enterprise-the-dawn-of-emergent-collaboration/) (2006), [Video](https://youtu.be/vM3p_Gqx3FA)
 1. Future Backwards
-1. Getting Things Done
+1. **Getting Things Done** by David Allen: a self-organization method for knowledge workers to collect, process, organize, review, and improve activities - Sources: [Website](https://gettingthingsdone.com), [Infographic](https://gettingthingsdone.com/2016/06/the-gtd-workflow-map/), [Video](https://m.youtube.com/watch?v=kOSFxKaqOm4)
 1. Grossmann Method
 1. Holacracy
 1. Hoshin Kanri
