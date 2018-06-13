@@ -11,8 +11,10 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 1. Business Motivation Model
 1. Cluetrain Manifesto
 1. **Community of Practice** by Etienne Wenger: group of people who share a passion for something they know how to do and who interact regularly to learn how to do it better - Sources: [Paper](https://hbr.org/2000/01/communities-of-practice-the-organizational-frontier) (2000), [Introduction Article](http://wenger-trayner.com/introduction-to-communities-of-practice/), [Quick Start-Up Guide](http://ec.europa.eu/employment_social/equal_consolidated/data/document/0709-cop-guide_en.pdf), [Video](https://youtu.be/71xF7HTEipo)
+1. Complex Adaptive Systems
 1. Cynefin
 1. Design Thinking
+1. Dynamic Governance
 1. Dual Operating System
 1. **Enterprise 2.0** by Andrew McAfee: the use of emergent social software platforms within companies, or between companies and their partners or customers - Sources: [Blog with Definition](http://andrewmcafee.org/2006/05/enterprise_20_version_20/) (2005), [Article](https://sloanreview.mit.edu/article/enterprise-the-dawn-of-emergent-collaboration/) (2006), [Video](https://youtu.be/vM3p_Gqx3FA)
 1. Future Backwards
@@ -49,7 +51,9 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 1. Scientific Management
 1. Scrum
 1. Sociocracy 3.0
+1. Viable System Model
 1. VUCA
 1. **Web 2.0** by Tim O‘Reilly: seeing the internet as a plattform and building applications that harness network effects to get better the more people use them - Sources: [Blog with definition](http://radar.oreilly.com/2006/12/web-20-compact-definition-tryi.html), Article [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) (2005), [Video](https://m.youtube.com/watch?v=CQibri7gpLM)
+1. Web Literacy Framework
 1. Workhacks
 1. Working Out Loud
