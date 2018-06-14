@@ -52,6 +52,7 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 1. Scaled Agile Framework
 1. Scientific Management
 1. Scrum
+1. Servant Leadership
 1. Sociocracy 3.0
 1. Viable System Model
 1. VUCA
