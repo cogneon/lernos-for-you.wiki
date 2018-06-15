@@ -42,7 +42,7 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 1. Mind map
 1. Mindset, Skillset, Toolset
 1. New Work
-1. Objective Key Results
+1. **Objective Key Results** by Andy Grove: agile planning and governence method for organizations, teams, and individuals - Souces: [Booklet](https://www.oreilly.com/business/free/files/introduction-to-okrs.pdf), [Video](https://youtu.be/mJB83EZtAjc)
 1. PDCA-Circle
 1. Personal Information Management
 1. Personal Knowledge Mastery
