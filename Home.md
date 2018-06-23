@@ -14,6 +14,7 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 1. **Community of Practice** by Etienne Wenger: group of people who share a passion for something they know how to do and who interact regularly to learn how to do it better - Sources: [Paper](https://hbr.org/2000/01/communities-of-practice-the-organizational-frontier) (2000), [Introduction Article](http://wenger-trayner.com/introduction-to-communities-of-practice/), [Quick Start-Up Guide](http://ec.europa.eu/employment_social/equal_consolidated/data/document/0709-cop-guide_en.pdf), [Video](https://youtu.be/71xF7HTEipo)
 1. CoderDojo
 1. Complex Adaptive Systems
+1. Core Competence
 1. **Cynefin** by David Snowden: a knowledge management model to explain the difference between simple, complicated, complex, and chaotic systems - Sources: [Article](https://hbr.org/2007/11/a-leaders-framework-for-decision-making) (2007), [Video](https://youtu.be/N7oz366X0-8), [Video](https://youtu.be/CD0QjLnzaog)
 1. Design Thinking
 1. Dynamic Governance
