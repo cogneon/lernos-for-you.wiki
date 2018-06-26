@@ -3,8 +3,10 @@ Welcome to the lernOS wiki! Everybody can contribute content related to #lernOS.
 # lernOS Roots & Inspiration
 lernOS was created inspired by a lot of methods, frameworks, and approaches to master living and working in the 21st century. Here is a (never complete) list:
 
+1. 21st Century Skills
 1. 70/20/10 Model
 1. Agile Manifesto
+1. Agile Mindset
 1. Ambidextrous Organization
 1. Balanced Scorecard
 1. Beyond Budgeting
@@ -23,6 +25,7 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 1. Future Backwards
 1. **Getting Things Done** by David Allen: a self-organization method for knowledge workers to collect, process, organize, review, and improve activities - Sources: [Website](https://gettingthingsdone.com), [Infographic](https://gettingthingsdone.com/2016/06/the-gtd-workflow-map/), [Video](https://m.youtube.com/watch?v=kOSFxKaqOm4)
 1. Grossmann Method
+1. Growth Mindset
 1. Holacracy
 1. Hoshin Kanri
 1. Intellectual Capital
