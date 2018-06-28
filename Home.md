@@ -1,5 +1,15 @@
 Welcome to the lernOS wiki! Everybody can contribute content related to #lernOS. Netiquette: be excellent to each other.
 
+# lernOS Toolkit
+* **Web Conferencing** like [Skype for Business](https://en.wikipedia.org/wiki/Skype_for_Business), [Skype](https://en.wikipedia.org/wiki/Skype), [Zoom](https://en.wikipedia.org/wiki/Zoom_Video_Communications), [GoToMeeting](https://en.wikipedia.org/wiki/GoToMeeting), [Circuit](https://circuit.com)
+* **Instant Messengers** like [Threema](https://en.wikipedia.org/wiki/Threema), [MS Teams](https://en.wikipedia.org/wiki/Microsoft_Teams), [Slack](https://en.wikipedia.org/wiki/Slack_(software)), [WhatsApp](https://en.wikipedia.org/wiki/WhatsApp), [WeChat](https://en.wikipedia.org/wiki/WeChat), [Telegram](https://en.wikipedia.org/wiki/Telegram_(service)), [Signal](https://en.wikipedia.org/wiki/Signal_(software)), [RocketChat](https://rocket.chat)
+* **Enterprise Social Networks** like [Jive](https://en.wikipedia.org/wiki/Jive_Software), [Yammer](https://en.wikipedia.org/wiki/Yammer), [Connections](https://en.wikipedia.org/wiki/IBM_Connections), [Lithium](https://en.wikipedia.org/wiki/Lithium_Technologies), [Workplace by Facebook](https://en.wikipedia.org/wiki/Workplace_by_Facebook)
+* **Personal Notebooks** like [OneNote](https://en.wikipedia.org/wiki/Microsoft_OneNote), [Evernote](https://en.wikipedia.org/wiki/Evernote), [TiddlyWiki](https://en.wikipedia.org/wiki/TiddlyWiki), [Etherpad](https://en.wikipedia.org/wiki/Etherpad)
+* **File Hosting Services** like [Dropbox](https://en.wikipedia.org/wiki/Dropbox_(service)), [OneDrive](https://en.wikipedia.org/wiki/OneDrive), [Google Drive](https://en.wikipedia.org/wiki/Google_Drive), [OwnCloud](https://en.wikipedia.org/wiki/OwnCloud)
+* **Task Management Services** like [Trello](https://en.wikipedia.org/wiki/Trello), [Microsoft ToDo](https://en.wikipedia.org/wiki/Microsoft_To-Do), [Microsoft Planner](https://en.wikipedia.org/wiki/Microsoft_Planner)
+* **Mind Mapping Software** like [XMind](https://en.wikipedia.org/wiki/XMind), [Freemind](https://en.wikipedia.org/wiki/FreeMind), [MindManager](https://en.wikipedia.org/wiki/MindManager), [iThoughts](https://www.toketaware.com/ithoughts-ios), [MindMeister](https://en.wikipedia.org/wiki/MindMeister)
+* **Weblog Software** like [Wordpress](https://en.wikipedia.org/wiki/WordPress), [Tumblr](https://en.wikipedia.org/wiki/Tumblr)
+
 # lernOS Roots & Inspiration
 lernOS was created inspired by a lot of methods, frameworks, and approaches to master living and working in the 21st century. Here is a (never complete) list:
 
