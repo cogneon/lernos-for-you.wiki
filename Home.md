@@ -21,6 +21,7 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 1. 70/20/10 Model
 1. Agile Manifesto
 1. Agile Mindset
+1. Agile Fluency Project
 1. Ambidextrous Organization
 1. Balanced Scorecard
 1. Beyond Budgeting
