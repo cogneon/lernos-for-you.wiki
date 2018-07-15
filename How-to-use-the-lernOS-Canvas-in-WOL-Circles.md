@@ -9,7 +9,40 @@ It’s totally up to you if you work with a paper version or a digital version o
 * If digital: download the preferred version of the digital Canvas (e.g. PowerPoint, OneNote) and practice to use it.
 
 # Step 2: Use the Canvas in the Circle
-...
+The WOL Circle guides come in a PDF version. Instead of printing the documents and writing the results of the exercises on that printed version you can write the results on sticky notes and put it on the Canvas. If something changes you just rewrite the sticky notes or move them around on the Canvas.
+
+This table gives you an overview which exercises will have an effect on the Canvas:
 
 | WOL | No. | Exercise | lernOS Canvas |
 |-----|-----|----------|---------------|
+| Week 1 | 1 |  |  |
+|  | 2 |  |  |
+|  | 3 |  |  |
+| Week 2 | 4 |  |  |
+|  | 5 |  |  |
+| Week 3 | 6 |  |  |
+|  | 7 |  |  |
+|  | 8 |  |  |
+| Week 4 | 9 |  |  |
+|  | 10 |  |  |
+| Week 5 | 11 |  |  |
+|  | 12 |  |  |
+| Week 6 | 13 |  |  |
+|  | 14 |  |  |
+|  | 15 |  |  |
+| Week 7 | 16 |  |  |
+|  | 17 |  |  |
+| Week 8 | 18 |  |  |
+|  | 19 |  |  |
+|  | 20 |  |  |
+| Week 9 | 21 |  |  |
+|  | 22 |  |  |
+| Week 10 | 23 |  |  |
+|  | 24 |  |  |
+|  | 25 |  |  |
+| Week 11 | 26 |  |  |
+|  | 27 |  |  |
+|  | 28 |  |  |
+| Week 12 | 29 |  |  |
+|  | 30 |  |  |
+|  | 31 |  |  |
