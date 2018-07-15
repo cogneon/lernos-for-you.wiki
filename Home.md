@@ -2,7 +2,7 @@ Welcome to the lernOS wiki! Everybody can contribute content related to #lernOS.
 
 # lernOS Tutorials
 
-* How to use the lernOS Canvas as a Tool in Working Out Loud Circles ([Video](https://youtu.be/7a1Vq7ism5Y))
+* [How to the lernOS Canvas in WOL Circles](https://github.com/simondueckert/lernos/wiki/How-to-use-the-lernOS-Canvas-in-WOL-Circles) ([Video](https://youtu.be/7a1Vq7ism5Y))
 
 # lernOS Toolkit
 * **Web Conferencing** like [Skype for Business](https://en.wikipedia.org/wiki/Skype_for_Business), [Skype](https://en.wikipedia.org/wiki/Skype), [Zoom](https://en.wikipedia.org/wiki/Zoom_Video_Communications), [GoToMeeting](https://en.wikipedia.org/wiki/GoToMeeting), [Circuit](https://circuit.com)
