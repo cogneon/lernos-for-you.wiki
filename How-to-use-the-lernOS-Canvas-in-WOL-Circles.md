@@ -15,9 +15,8 @@ This table gives you an overview which exercises will have an effect on the Canv
 
 | WOL | No. | Exercise | lernOS Canvas |
 |-----|-----|----------|---------------|
-| Week 1 | 1 | What brought you here?
- | - |
-|  | 2 |  |  |
+| Week 1 | 1 | What brought you here? | - |
+|  | 2 | Your goal for the next 12 weeks | My Objectives & Key Results: formulate WOL goal as OKR |
 |  | 3 |  |  |
 | Week 2 | 4 |  |  |
 |  | 5 |  |  |
