@@ -15,7 +15,8 @@ This table gives you an overview which exercises will have an effect on the Canv
 
 | WOL | No. | Exercise | lernOS Canvas |
 |-----|-----|----------|---------------|
-| Week 1 | 1 |  |  |
+| Week 1 | 1 | What brought you here?
+ | - |
 |  | 2 |  |  |
 |  | 3 |  |  |
 | Week 2 | 4 |  |  |
