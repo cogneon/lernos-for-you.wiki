@@ -10,3 +10,6 @@ It’s totally up to you if you work with a paper version or a digital version o
 
 # Step 2: Use the Canvas in the Circle
 ...
+
+| WOL | No. | Exercise | lernOS Canvas |
+|-----|-----|----------|---------------|
