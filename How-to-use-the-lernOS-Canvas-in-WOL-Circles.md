@@ -17,32 +17,32 @@ This table gives you an overview which exercises will have an effect on the Canv
 |-----|-----|----------|---------------|
 | Week 1 | 1 | What brought you here? | - |
 |  | 2 | Your goal for the next 12 weeks | My Objectives & Key Results: formulate WOL goal as OKR |
-|  | 3 |  |  |
-| Week 2 | 4 |  |  |
-|  | 5 |  |  |
-| Week 3 | 6 |  |  |
-|  | 7 |  |  |
-|  | 8 |  |  |
-| Week 4 | 9 |  |  |
-|  | 10 |  |  |
-| Week 5 | 11 |  |  |
-|  | 12 |  |  |
-| Week 6 | 13 |  |  |
-|  | 14 |  |  |
-|  | 15 |  |  |
-| Week 7 | 16 |  |  |
-|  | 17 |  |  |
-| Week 8 | 18 |  |  |
-|  | 19 |  |  |
-|  | 20 |  |  |
-| Week 9 | 21 |  |  |
-|  | 22 |  |  |
-| Week 10 | 23 |  |  |
-|  | 24 |  |  |
-|  | 25 |  |  |
-| Week 11 | 26 |  |  |
-|  | 27 |  |  |
-|  | 28 |  |  |
-| Week 12 | 29 |  |  |
-|  | 30 |  |  |
-|  | 31 |  |  |
+|  | 3 | Create your first relationship list | My Relationships: put names/roles there |
+| Week 2 | 4 | Intimacy levels | My Relationships: put intimacy level 1-5 next to names |
+|  | 5 | Make your first contributions | My Social Networks: list networks where you found people |
+| Week 3 | 6 | Pay yourself first | - |
+|  | 7 | Leveraging existing networks | My Social Networks: update network list and add groups you found |
+|  | 8 | Another universal gift | My Relationships: add the two people you sent a message |
+| Week 4 | 9 | The inbox empathy game | - |
+|  | 10 | The inbox empathy game | My Knowledge Assets: add article, book, video you chose, My Relationships: add the three people you sent the ressource |
+| Week 5 | 11 | So much to offer | My Knowledge&Skills: add knowledge domains/skills from facts list |
+|  | 12 | Make a personal connection | - |
+| Week 6 | 13 | Who are you? | My Social Networks: add new networks and link names to your profile |
+|  | 14 | Update your main online profile | My Social Netowrks: mark your main profile (e.g. bold) |
+|  | 15 | A better way to connect | - |
+| Week 7 | 16 | A letter from your future self | - |
+|  | 17 | Share your aspiration | My Social Networks: update main profile if necessary |
+| Week 8 | 18 | The habit checklist | - |
+|  | 19 | Create your own progress chart | My Objectives & Key Results: use checkboxes next to OKRs |
+|  | 20 | I‘d like to introduce you to … | - |
+| Week 9 | 21 | Your top ten | My Knowledge Assets: add your top ten resources |
+|  | 22 | The dinner table university | My Knowledge & Skills: add topics you learned something about |
+| Week 10 | 23 | The contribution checklist | My Knowledge Assets: add contributions from checklist |
+|  | 24 | From ad hoc to systematic | My Relationships: add dates to relationships |
+|  | 25 | Offering vulnerability | - |
+| Week 11 | 26 | Finding tribes you care about | My Social Networks: add tribes like groups in week 3 |
+|  | 27 | Who‘s leading tribes? | My Relationships: add leaders or active members from the tribe |
+|  | 28 | What‘s your lemonade stand? | - |
+| Week 12 | 29 | Your one thing | - |
+|  | 30 | Time capsules | - |
+|  | 31 | Pay it forward | - |
