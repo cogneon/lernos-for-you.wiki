@@ -76,4 +76,4 @@ lernOS was created inspired by a lot of methods, frameworks, and approaches to m
 1. **Web 2.0** by Tim O‘Reilly: seeing the internet as a plattform and building applications that harness network effects to get better the more people use them - Sources: [Blog with definition](http://radar.oreilly.com/2006/12/web-20-compact-definition-tryi.html), Article [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) (2005), [Video](https://m.youtube.com/watch?v=CQibri7gpLM)
 1. Web Literacy Framework
 1. Workhacks
-1. Working Out Loud
+1. [Working Out Loud](https://workingoutloud.com)
