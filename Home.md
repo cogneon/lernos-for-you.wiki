@@ -4,7 +4,11 @@ Welcome to the lernOS wiki! Everybody can contribute content related to #lernOS.
 For creating and maintaining the lernOS content a lot of software is used. We try to use open source software if possible.
 
 * [Atom](https://atom.io) - [markdown](https://en.wikipedia.org/wiki/Markdown) editor for writing the single source content.
-* [Github Desktop](https://desktop.github.com) - client to sync the sources of the [lernOS repository](https://github.com/simondueckert/lernos) on github between developers desktops and the cloud
+* [Calibre](https://calibre-ebook.com) - e-book management software for adding the covers and creating mobi format from epub.
+* [Github Desktop](https://desktop.github.com) - client to sync the sources of the [lernOS repository](https://github.com/simondueckert/lernos) on github between developers desktops and the cloud.
+* [Inkscape](https://inkscape.org) - for creating the vector graphics for the guide. Images are provided in [scalable vector graphic](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) format (SVG) and PNG (96 and 300 dpi).
+* [MiKTeX](https://miktex.org) - LaTeX distribution for Windows used by pandoc to create pdf format.
+* [Pandoc](https://pandoc.org) - converter for converting the markdown source to other formats (e.g. docx, pdf, epub, html).
 
 # lernOS Toolkit
 * **Web Conferencing** like [Skype for Business](https://en.wikipedia.org/wiki/Skype_for_Business), [Skype](https://en.wikipedia.org/wiki/Skype), [Zoom](https://en.wikipedia.org/wiki/Zoom_Video_Communications), [GoToMeeting](https://en.wikipedia.org/wiki/GoToMeeting), [Circuit](https://circuit.com)
