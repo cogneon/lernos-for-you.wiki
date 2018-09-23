@@ -7,6 +7,7 @@ For creating and maintaining the lernOS content a lot of software is used. We tr
 * [Calibre](https://calibre-ebook.com) - e-book management software for adding the covers and creating mobi format from epub.
 * [Github Desktop](https://desktop.github.com) - client to sync the sources of the [lernOS repository](https://github.com/simondueckert/lernos) on github between developers desktops and the cloud.
 * [Inkscape](https://inkscape.org) - for creating the vector graphics for the guide. Images are provided in [scalable vector graphic](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) format (SVG) and PNG (96 and 300 dpi).
+* [Microsoft OneNote](https://en.wikipedia.org/wiki/Microsoft_OneNote) - digital notebook used for the circle template and the [memex](https://en.wikipedia.org/wiki/Memex) (in the future)
 * [MiKTeX](https://miktex.org) - LaTeX distribution for Windows used by pandoc to create pdf format.
 * [Pandoc](https://pandoc.org) - converter for converting the markdown source to other formats (e.g. docx, pdf, epub, html).
 
