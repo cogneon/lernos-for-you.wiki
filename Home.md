@@ -1,5 +1,11 @@
 Welcome to the lernOS wiki! Everybody can contribute content related to #lernOS. Netiquette: be excellent to each other.
 
+# Used Software
+For creating and maintaining the lernOS content a lot of software is used. We try to use open source software if possible.
+
+* [Atom](https://atom.io) - [markdown](https://en.wikipedia.org/wiki/Markdown) editor for writing the single source content.
+* [Github Desktop](https://desktop.github.com) - client to sync the sources of the [lernOS repository](https://github.com/simondueckert/lernos) on github between developers desktops and the cloud
+
 # lernOS Toolkit
 * **Web Conferencing** like [Skype for Business](https://en.wikipedia.org/wiki/Skype_for_Business), [Skype](https://en.wikipedia.org/wiki/Skype), [Zoom](https://en.wikipedia.org/wiki/Zoom_Video_Communications), [GoToMeeting](https://en.wikipedia.org/wiki/GoToMeeting), [Circuit](https://circuit.com)
 * **Instant Messengers** like [Threema](https://en.wikipedia.org/wiki/Threema), [MS Teams](https://en.wikipedia.org/wiki/Microsoft_Teams), [Slack](https://en.wikipedia.org/wiki/Slack_(software)), [WhatsApp](https://en.wikipedia.org/wiki/WhatsApp), [WeChat](https://en.wikipedia.org/wiki/WeChat), [Telegram](https://en.wikipedia.org/wiki/Telegram_(service)), [Signal](https://en.wikipedia.org/wiki/Signal_(software)), [RocketChat](https://rocket.chat)
