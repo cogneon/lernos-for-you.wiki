@@ -15,6 +15,8 @@ For creating and maintaining the lernOS content a lot of software is used. We tr
 One basic idea of lernOS is that it is not a one size fits all approach. Users (individuals and organizations) should adapt it to their needs. If users publish their adoptions they can list and link it here in this section. Just add another bullet point, a title, a short description and a link if available.
 
 * [lernOS Canvas vhs Edition](‪https://www.vhs-lingen.de/unser-kursangebot/kurs/Info-Abend+Was+sind+Working+Out+Loud-+und+lernOS-Zirkel+Die+neue+Welle/nr/2018H44010/bereich/details) - a adoption of the lernOS Canvas by [@martinlindner](https://twitter.com/martinlindner) for adult education centers (german: Volkshochschule).
+* [Sketchnote Out Loud](https://twitter.com/karlcdamke/status/1041617789285556224?s=21) - a lernOS style by [@karlcdamke](https://twitter.com/karlcdamke) to learn sketchnoting in a lernOS Circle.
+* ... add your contribution here ...
 
 # lernOS Toolkit
 * **Web Conferencing** like [Skype for Business](https://en.wikipedia.org/wiki/Skype_for_Business), [Skype](https://en.wikipedia.org/wiki/Skype), [Zoom](https://en.wikipedia.org/wiki/Zoom_Video_Communications), [GoToMeeting](https://en.wikipedia.org/wiki/GoToMeeting), [Circuit](https://circuit.com)
