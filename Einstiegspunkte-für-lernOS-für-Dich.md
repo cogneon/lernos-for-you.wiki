@@ -1,4 +1,4 @@
-Sammlung thematischer "Einstiegspunkte" in lernOS für Dich. Welche Schlagwort helfen Newbies den Einstieg zu erleichtern.
+Sammlung thematischer "Einstiegspunkte" in lernOS für Dich. Welche Schlagwort helfen Individuen / Organisationen / Teams den Einstieg zu erleichtern?
 
 Alle drei Ebenen
 
@@ -9,6 +9,7 @@ Alle drei Ebenen
 - prokrastination
 - ...
 
+# Ebene der Organisation
 ## KMMM x überfluss vs. knappheit --  16 Strategische Fragen, die meisten gar nicht so verkehrt
 - ask: too much of {key area}
 - ask. too little of {key area}
