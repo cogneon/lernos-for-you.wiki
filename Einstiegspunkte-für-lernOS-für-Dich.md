@@ -26,20 +26,35 @@ Alle drei Ebenen
 |                                   |                |           |          |                     |                 |
 
 1: strategy is changing to often
+
 2: strategy "not known" to "everybody"
+
 3: to much micromanagement by middle / firstline managers
+
 4: no leaders but "administrators"
+
 5: VUCA experience -- environment too dynamic / unstable
+
 6: only few partnerships --> risks
+
 7: tool mess, "grown" (meta)data strctures and formats
+
 8: lack of coherence / interfaces in tools and (meta)data
+
 9: too many tools ;-) too many rooms
+
 10: insufficient (number of?) tools ; to little physical space (corona!)
+
 11: ? too much skills ? wrong staffing process
+
 12: wrong skills / competencies; no systematic staffing process
+
 13: to much culture (non-sense): no coherent culture // knowledge / learning adverse culture
+
 14: see 13
+
 15: too many processes, rules, circulars, roles; contradicting <-- yes, this makes sense :-)
+
 16: insufficient number of roles, processes org. <-- not really in most orgs
 
 
