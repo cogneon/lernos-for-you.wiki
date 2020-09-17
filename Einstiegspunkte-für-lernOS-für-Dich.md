@@ -1,6 +1,6 @@
 Sammlung thematischer "Einstiegspunkte" in lernOS für Dich. Welche Schlagwort helfen Individuen / Organisationen / Teams den Einstieg zu erleichtern?
 
-Alle drei Ebenen
+Alle drei Ebenen (EmergenzEbenen)
 
 Überfluss vs. Knappheit (Kontradieff)  X  "einfache" Modelle (morphologischer Kasten)
 - collection of \<Info-Type\> : finding, keepig, sharing, ... (re-)publishing 
@@ -8,6 +8,10 @@ Alle drei Ebenen
 - Informationsflut
 - prokrastination
 - ...
+
+# Ebene des Individuums
+
+# Ebende des Teams
 
 # Ebene der Organisation
 ## KMMM x überfluss vs. knappheit --  16 Strategische Fragen, die meisten gar nicht so verkehrt
