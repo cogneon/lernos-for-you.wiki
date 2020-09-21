@@ -59,6 +59,7 @@ Alle drei Ebenen (EmergenzEbenen)
 14: see 13
 
 15: too many processes, rules, circulars, roles; contradicting <-- yes, this makes sense :-)
+    More selforganisation
 
 16: insufficient number of roles, processes org. <-- not really in most orgs
 
